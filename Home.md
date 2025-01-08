@@ -13,27 +13,27 @@ Este documento describe las convenciones de nombres que deben seguirse para los 
 
 ### Backend API
 
-- **Nombre del Proyecto**: `smartflow-api`
+- **Nombre del Proyecto**: `api.smartflow`
 - **Descripción**: Este proyecto contiene la API backend para el sistema SmartFlow.
 
 ### Frontend Web
 
-- **Nombre del Proyecto**: `smartflow-web`
+- **Nombre del Proyecto**: `web.smartflow`
 - **Descripción**: Este proyecto contiene la aplicación web frontend para el sistema SmartFlow.
 
 ### Servicio de Autenticación
 
-- **Nombre del Proyecto**: `smartflow-auth-service`
+- **Nombre del Proyecto**: `api.smartflow.auth`
 - **Descripción**: Este proyecto contiene el servicio de autenticación para el sistema SmartFlow.
 
 ### Biblioteca de Utilidades
 
-- **Nombre del Proyecto**: `smartflow-utils`
+- **Nombre del Proyecto**: `utils.smartflow`
 - **Descripción**: Este proyecto contiene una biblioteca de utilidades comunes para el sistema SmartFlow.
 
 ### Documentación
 
-- **Nombre del Proyecto**: `smartflow-docs`
+- **Nombre del Proyecto**: `docs.smartflow`
 - **Descripción**: Este proyecto contiene la documentación para el sistema SmartFlow.
 
 ## Monorepo
